@@ -14,7 +14,7 @@ He listens, answers with a voice, makes faces and walks a little. His body is th
 | `img/` | the pictures of the guide |
 
 ## You need
-A 3D printer, a soldering iron, a multimeter, a Windows computer and about 40 euros of parts, plus a few small ones. The full list is in the guide. The brain uses the Claude API: you need your own key, and it costs a little per conversation.
+A 3D printer, a soldering iron, a multimeter, a Windows computer and about 57 euros of parts (one robot, parts bought in the usual packs). The full list with the price of every part is in the guide. The brain uses the Claude API: you need your own key, and it costs a little per conversation.
 
 ## Not tested by us yet
 - Running on one cell with a fuse. Ours runs on two cells side by side.
