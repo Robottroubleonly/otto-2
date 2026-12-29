@@ -1,0 +1,6 @@
+Otto 2 build package by Robot Trouble, https://www.youtube.com/@RobotTrouble
+Licence: Creative Commons Attribution-ShareAlike 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+
+body.stl, leg.stl, foot_left.stl and foot_right.stl are the unchanged Otto DIY parts, https://www.ottodiy.com, CC BY-SA 4.0.
+Changed or new: head, face, cap, hair, shoes, trophy, electronics, programs.
+No warranty. You build and use it at your own risk.
