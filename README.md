@@ -4,7 +4,7 @@
 
 He listens, answers with a voice, makes faces and walks a little. His body is the free [Otto DIY](https://www.ottodiy.com) robot, his head is new, and an AI does the talking.
 
-**Start here:** open the build guide, `index.html`. Download everything with **Code > Download ZIP**, unpack it and open the file in your browser. It has 56 steps with pictures.
+**Start here:** open the build guide, `index.html`. Download everything with **Code > Download ZIP**, unpack it and open the file in your browser. It has 56 steps with pictures. The same guide to print or read on a phone: `Otto_2_build_guide_56_steps.pdf`.
 
 | Folder | What is in it |
 |---|---|
@@ -17,7 +17,6 @@ He listens, answers with a voice, makes faces and walks a little. His body is th
 A 3D printer, a soldering iron, a multimeter, a Windows computer and about 40 euros of parts, plus a few small ones. The full list is in the guide. The brain uses the Claude API: you need your own key, and it costs a little per conversation.
 
 ## Not tested by us yet
-- The speaker mount in `head_C2.stl` is new. On our own robot the first version was too narrow. Print `speaker_test_piece.stl` first (40 minutes).
 - Running on one cell with a fuse. Ours runs on two cells side by side.
 
 ## Safety
