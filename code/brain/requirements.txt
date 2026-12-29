@@ -1,0 +1,4 @@
+anthropic
+openai-whisper
+numpy
+pillow
